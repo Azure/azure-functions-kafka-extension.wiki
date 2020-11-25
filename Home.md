@@ -6,7 +6,9 @@ Welcome to the azure-functions-kafka-extension wiki!
 
 Consumer group is based on the function not instance. For example, If the app contains only one function that belong to one consumer group. Then in scaling out each instance will belong to the same consumer group.
 
-```
+_java sample_
+
+```java
 @KafkaTrigger(topic = "",
         brokerList="",
         consumerGroup="",
