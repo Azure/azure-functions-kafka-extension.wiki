@@ -26,7 +26,7 @@ Go to the Release, you will find a Draft PR that is automatically created. If it
 
 # MyGet
 
-Tagging master will run CI to publish it to MyGet. Login to the MyGet, then find Kafka extension, 
+Tagging master will run CI to publish it to [MyGet](https://www.myget.org/feed/azure-appservice-staging/package/nuget/Microsoft.Azure.WebJobs.Extensions.Kafka). Login to the MyGet, then find Kafka extension, 
 then publish to `NuGet.org`.
 
 It will take some time, double check if it is published to the [NuGet.org:Microsoft.Azure.WebJobs.Extensions.Kafka](https://www.nuget.org/packages/Microsoft.Azure.WebJobs.Extensions.Kafka/)
