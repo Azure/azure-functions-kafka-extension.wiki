@@ -15,7 +15,7 @@ Kafka Extension New version: <<NEW VERSION>> e.g. 3.3.2
 This pipeline will automatically create a PR. Review it and approve it. 
 
 # Release
-
+NOTE: Currently, Release requires with tsushi. Please contact him before you do this process.
 Go to the GitHub Action then select `Release` > `Run Workflow`.
 This pipeline will create a release and merge `dev` to `master` then tag with the new version. 
 ```
